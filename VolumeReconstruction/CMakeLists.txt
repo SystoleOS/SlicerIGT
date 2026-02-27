@@ -70,6 +70,7 @@ set(MODULE_TARGET_LIBRARIES
   vtkVolumeReconstruction
   vtkSlicerIGSIOCommon
   vtkSlicerSequencesModuleMRML
+  qMRMLWidgets
   )
 
 set(MODULE_RESOURCES
