@@ -58,6 +58,7 @@ set(MODULE_TARGET_LIBRARIES
   vtkSlicer${MODULE_NAME}ModuleMRML
   vtkSlicer${MODULE_NAME}ModuleLogic
   ${QT_LIBRARIES}
+  Qt5::Multimedia
   qMRMLWidgets
   MRMLLogic
   MRMLDisplayableManager
