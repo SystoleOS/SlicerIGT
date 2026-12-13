@@ -8,9 +8,9 @@ SystoleOS packages SlicerIGT in the [guix-systole](https://github.com/SystoleOS/
 
 | Branch | On top of (upstream) | guix-systole package | Vendored as |
 |---|---|---|---|
-| `Systole-patches-<module>` | `42091cddf6` | `slicer-igt-<module>` | `systole/systole/packages/patches/slicer-igt/<module>/` |
+| [`Systole-patches`](https://github.com/SystoleOS/SlicerIGT/tree/Systole-patches) | `42091cddf6` | `slicer-igt` | `systole/systole/packages/patches/slicer-igt/` |
 
-Each SlicerIGT module is its own guix-systole package and applies its own patches to the same upstream commit, so there is one branch per module (`Systole-patches-breachwarning`, `Systole-patches-watchdog`, ...).
+guix-systole builds SlicerIGT as one extension.  The `Systole-patches-<module>` branches belong to the per-module packages it replaced and are no longer used.
 
 Branches under `archive/` are superseded patch branches, kept for their history.  Other branches come from upstream.
 
