@@ -19,9 +19,12 @@ set(${KIT}_TARGET_LIBRARIES
   )
 
 #-----------------------------------------------------------------------------
-# Designer plugins have to be installed at the some location as other
-# Slicer core designer plugins
-set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${Slicer_DIR}/bin)
+# ctkMacroBuildQtDesignerPlugin writes the plugin to
+# ${CMAKE_LIBRARY_OUTPUT_DIRECTORY}/designer: in this project's build tree,
+# next to the libraries of the modules.
+if(NOT CMAKE_LIBRARY_OUTPUT_DIRECTORY)
+  set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/${Slicer_QTLOADABLEMODULES_LIB_DIR})
+endif()
 
 ctkMacroBuildQtDesignerPlugin(
   NAME ${KIT}
